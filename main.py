@@ -4,7 +4,7 @@ from PIL import Image
 from io import BytesIO
 
 st.title("Bing Picture of the Day")
-st.write("Be Mesmerised by the Nature's Wowness")
+st.write("Be Mesmerised by the Nature's Wow-ness")
 
 url = "https://bing.biturl.top/?resolution=1920x1080&format=image&index=random&mkt=en-IN"
 request = requests.get(url, timeout=5)
